@@ -22,7 +22,7 @@ Add the SDK to your `pubspec.yaml`:
 dependencies:
   tcgdex_sdk:
     git:
-      url: https://github.com/Sobydamn/tcgdex-dart-sdk.git
+      url: https://github.com/verxos/tcgdex-dart-sdk.git
 ```
 
 Then run:
