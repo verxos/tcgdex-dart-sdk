@@ -1,4 +1,4 @@
-import 'package:dart_sdk/dart_sdk.dart';
+import 'package:tcgdex_sdk/tcgdex_sdk.dart';
 import 'package:test/test.dart';
 
 void main() {

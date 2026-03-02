@@ -1,5 +1,5 @@
 // Import our own SDK
-import 'package:dart_sdk/dart_sdk.dart';
+import 'package:tcgdex_sdk/tcgdex_sdk.dart';
 
 void main() async {
   print('--- Starting TCGdex SDK Test ---');

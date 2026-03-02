@@ -20,7 +20,7 @@ Add the SDK to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  dart_sdk:
+  tcgdex_sdk:
     git:
       url: https://github.com/Sobydamn/tcgdex-dart-sdk.git
 ```
@@ -36,7 +36,7 @@ flutter pub get
 ## Quick Start
 
 ```dart
-import 'package:dart_sdk/dart_sdk.dart';
+import 'package:tcgdex_sdk/tcgdex_sdk.dart';
 
 void main() async {
   final tcgdex = TCGdex();
@@ -189,7 +189,7 @@ print('Random card: ${randomCard?.name}');
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:dart_sdk/dart_sdk.dart';
+import 'package:tcgdex_sdk/tcgdex_sdk.dart';
 
 class PokemonCardSearch extends StatefulWidget {
   @override
